@@ -97,6 +97,7 @@ The standards message should be backed by concrete operating discipline inspired
 The current surface uses a restrained technical palette, compact labels, condensed identity headlines, soft panels, and quiet signal accents. That restraint is useful only when it supports credibility. It must never collapse into generic SaaS, AI-startup gloss, dashboard theater, or transformation-speak.
 
 **Key Characteristics:**
+
 - Dark, focused, and calm, with red used as the identity and action signal, violet used as a product/practice signal, and green reserved for status.
 - Large condensed identity typography for major page turns, quieter title typography for cards and details, and enough negative space to let difficult topics breathe.
 - Rounded panels are allowed, but only when they clarify a real grouping or workflow.
@@ -108,17 +109,21 @@ The current surface uses a restrained technical palette, compact labels, condens
 The palette is restrained technical dark mode with a red identity/action signal, violet product/practice signal, and one small status accent.
 
 ### Primary
+
 - **Identity Red**: The brand and primary action signal. Use for the real logo, main CTAs, tiny section markers, and the smallest number of proof accents.
 - **Coaching Violet**: Product/practice accent. Use for working panels, important labels, focus affordances, arrows, counters, and selected proof moments.
 - **Coaching Violet Light**: The lighter interaction and metadata accent. Use for hover states, labels, arrows, counters, and glows that need to remain quiet.
 
 ### Secondary
+
 - **Signal Green**: Small status, readiness, and progress cues. Use as a dot, glow, or subtle wash only. It should not become a second brand color competing with violet.
 
 ### Tertiary
+
 - **Danger Rose**: Reserved for future error states, validation, or warning copy. It exists in the token set but should stay rare.
 
 ### Neutral
+
 - **Deep Bench Black**: Deepest page depth and hero gradient origin.
 - **Midnight Workbench**: Primary page background.
 - **Panel Charcoal**: Card and module foundation.
@@ -165,6 +170,7 @@ New CSS should not introduce raw `rgba()` values for surfaces, borders, shadows,
 **Character:** The current type pairs a condensed motorsport-adjacent display face with a highly readable body face. Major headings can be loud and direct. Cards, proof, form copy, and process details should stay quieter so the site feels senior rather than shouty.
 
 ### Hierarchy
+
 - **Display** (700, `clamp(48px, 8vw, 86px)`, 0.95): Hero headlines only. Uppercase is allowed here because it echoes the logo.
 - **Headline** (700, `clamp(34px, 4.8vw, 56px)`, 1): Section declarations and major narrative turns. Use uppercase sparingly but deliberately.
 - **Title** (700, `22px`, 1.15): Card titles, proof titles, and process steps. Use title case, not all caps, to keep the long page from becoming aggressive.
@@ -187,6 +193,7 @@ The site keeps the brand typography but loads the Google Fonts stylesheet asynch
 Depth comes from tonal layering, hairline borders, and one ambient shadow vocabulary. Most surfaces are nearly flat at rest. Elevated panels appear when a block needs to feel like a working artifact, such as the operating loop, quote band, or contact form.
 
 ### Shadow Vocabulary
+
 - **Ambient Panel** (`var(--shadow)`): Use for hero panels, quote bands, and forms that need structural priority.
 - **Inset Hairline** (`inset 0 1px 0 var(--surface-hairline)`): Use for normal cards to separate them from the background without floating.
 - **Violet Mark Glow** (`inset 0 0 18px var(--violet-glow)`): Use only for the brand mark or similarly tiny identity artifacts.
@@ -211,16 +218,19 @@ Motion is a quiet working-room reveal, not a showpiece. The homepage uses one re
 ## 5. Components
 
 ### Buttons
+
 - **Shape:** Fully rounded pill (`999px`) with compact horizontal padding (`0 16px`) and a minimum height of `44px`.
 - **Primary:** Identity Red background with Text Chalk foreground. Use for the single highest-intent action on a surface.
 - **Hover / Focus:** Hover lifts `translateY(-1px)` and brightens the red. Focus uses a violet or red ring with WCAG-visible contrast.
 - **Secondary:** Transparent dark surface with a soft white border. Use for intra-page navigation and lower-commitment exploration.
 
 ### Chips
+
 - **Style:** Rounded pill (`999px`), muted text, soft border, and transparent surface.
 - **Purpose:** Client names and compact proof signals. Chips must stay factual. Do not turn them into decorative badges.
 
 ### Cards / Containers
+
 - **Corner Style:** Standard cards use a generous curve (`18px`). Major artifacts use `24px`.
 - **Background:** Subtle translucent surface over the dark workbench. Featured cards may use a violet wash.
 - **Shadow Strategy:** Normal cards use inset hairline only. Hero panels, forms, and quotes use Ambient Panel.
@@ -228,16 +238,19 @@ Motion is a quiet working-room reveal, not a showpiece. The homepage uses one re
 - **Internal Padding:** Standard card padding is `22px`; smaller nested loop cards use `16px`.
 
 ### Inputs / Fields
+
 - **Style:** Dark field background, soft border, `12px` radius, `13px 14px` padding.
 - **Focus:** Violet border plus a soft four-pixel focus halo.
 - **Error / Disabled:** Danger Rose marks validation problems through a soft border, a low-chroma red field halo, inline recovery copy, and a compact form-level alert. Error copy should say exactly what to fix and preserve the visitor's input.
 
 ### Navigation
+
 - **Style:** Sticky dark header with backdrop blur, cropped K/R mark, condensed uppercase brand wordmark, muted text links, and a pill CTA.
 - **Hover:** Text brightens to Text Chalk.
 - **Mobile:** Current implementation hides section links below `900px`. Future work must preserve a clear contact path on small screens.
 
 ### Operating Loop Panel
+
 - **Style:** Large `24px` rounded panel with Ambient Panel shadow, radial violet wash, and three compact loop cards.
 - **Purpose:** Show the working agreement: listen where the work happens, ship the smallest valuable slice, leave people stronger.
 - **Rule:** This component is a proof artifact, not a fake dashboard. Do not add meaningless charts or product chrome.
@@ -245,6 +258,7 @@ Motion is a quiet working-room reveal, not a showpiece. The homepage uses one re
 ## 6. Do's and Don'ts
 
 ### Do:
+
 - **Do** keep the system direct, practical, and trusted. Every visual move should support a senior boutique product development consultancy’s credibility.
 - **Do** make high standards tangible through product judgment, engineering care, clear process, co-creation, explicit decisions, accessibility, and verification evidence.
 - **Do** imply close collaboration and trusted partner relationships without making the company feel large, generic, or outsourced.
@@ -255,6 +269,7 @@ Motion is a quiet working-room reveal, not a showpiece. The homepage uses one re
 - **Do** maintain WCAG AA contrast, visible keyboard focus, semantic labels, and mobile-friendly targets.
 
 ### Don't:
+
 - **Don't** use generic SaaS and AI-startup landing page patterns.
 - **Don't** use vague productivity promises, glossy AI magic, gradient-heavy hero clichés, interchangeable card grids, dashboard theater, or corporate transformation-speak.
 - **Don't** make the consulting offer feel like staff augmentation, a course catalog, or a trendy AI agency.

@@ -289,12 +289,7 @@
         "--danger-wash",
         "--danger-halo"
       ],
-      "depth": [
-        "--deep-shadow",
-        "--soft-shadow",
-        "--mask-strong",
-        "--shadow"
-      ]
+      "depth": ["--deep-shadow", "--soft-shadow", "--mask-strong", "--shadow"]
     },
     "performance": {
       "fontLoading": "Google Fonts stylesheet loads asynchronously with media=print/onload, display=optional, and a noscript fallback to preserve first paint and avoid web-font layout shift.",

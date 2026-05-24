@@ -13,7 +13,13 @@ Static single-page site for Knight Rider Consulting, ready for Netlify.
 The contact form is configured with:
 
 ```html
-<form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/thanks.html">
+<form
+  name="contact"
+  method="POST"
+  data-netlify="true"
+  netlify-honeypot="bot-field"
+  action="/thanks.html"
+></form>
 ```
 
 Deploy the repository/folder to Netlify with publish directory `.`. Netlify will detect the form during deploy and capture submissions under **Forms → contact**.
