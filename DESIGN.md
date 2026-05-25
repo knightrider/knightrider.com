@@ -1,6 +1,6 @@
 ---
 name: Knight Rider Consulting
-description: A dark, plain-spoken product development brand system for high-standards teams, co-created software, AI, XP, modernization, and cultural change.
+description: A dark, plain-spoken product development brand system for high-standards teams building new software products, with disciplined AI use when it helps the product.
 colors:
   midnight-workbench: "oklch(9% 0.008 24)"
   deep-bench-black: "oklch(4% 0.006 24)"
@@ -10,8 +10,8 @@ colors:
   muted-slate: "oklch(72% 0.02 255)"
   quiet-slate: "oklch(56% 0.018 255)"
   identity-red: "oklch(62% 0.25 29)"
-  coaching-violet: "oklch(56% 0.17 285)"
-  coaching-violet-light: "oklch(72% 0.15 285)"
+  product-violet: "oklch(56% 0.17 285)"
+  product-violet-light: "oklch(72% 0.15 285)"
   signal-green: "oklch(70% 0.18 155)"
   danger-rose: "oklch(70% 0.19 20)"
 typography:
@@ -86,9 +86,9 @@ components:
 
 ## 1. Overview
 
-**Creative North Star: "The Working Agreement"**
+**Creative North Star: "The Product Decision Room"**
 
-This system should feel like a small group of senior product practitioners sitting beside a team and making the work legible. It is dark because the scene is concentrated technical decision-making: product and engineering leaders looking at consequential software, late enough in the problem that vague optimism is no longer useful. The mood is human, plain-spoken, team-centered, collaborative, standards-driven, and selective.
+This system should feel like a small group of senior product practitioners helping leaders make a product decision they can stand behind. It is dark because the scene is concentrated product and technical decision-making: leaders looking at a consequential opportunity, late enough that vague optimism is no longer useful. The mood is human, plain-spoken, team-centered, collaborative, standards-driven, and selective.
 
 Knight Rider Consulting is a boutique product development consultancy founded by Dale Lotts, but the brand should not center Dale as the product. It should present a close-working product practice that can collaborate with other boutique consultancies sharing similar methods, standards, and delivery values. The core message is high-standards co-creation: "You care about the product. So do we."
 
@@ -111,8 +111,8 @@ The palette is restrained technical dark mode with a red identity/action signal,
 ### Primary
 
 - **Identity Red**: The brand and primary action signal. Use for the real logo, main CTAs, tiny section markers, and the smallest number of proof accents.
-- **Coaching Violet**: Product/practice accent. Use for working panels, important labels, focus affordances, arrows, counters, and selected proof moments.
-- **Coaching Violet Light**: The lighter interaction and metadata accent. Use for hover states, labels, arrows, counters, and glows that need to remain quiet.
+- **Product Violet**: Product/practice accent. Use for working panels, important labels, focus affordances, arrows, counters, and selected proof moments.
+- **Product Violet Light**: The lighter interaction and metadata accent. Use for hover states, labels, arrows, counters, and glows that need to remain quiet.
 
 ### Secondary
 
@@ -262,7 +262,7 @@ Motion is a quiet working-room reveal, not a showpiece. The homepage uses one re
 - **Do** keep the system direct, practical, and trusted. Every visual move should support a senior boutique product development consultancy’s credibility.
 - **Do** make high standards tangible through product judgment, engineering care, clear process, co-creation, explicit decisions, accessibility, and verification evidence.
 - **Do** imply close collaboration and trusted partner relationships without making the company feel large, generic, or outsourced.
-- **Do** use Identity Red as the primary action color and Coaching Violet as the product/practice accent.
+- **Do** use Identity Red as the primary action color and Product Violet as the product/practice accent.
 - **Do** use Signal Green for status-like cues only.
 - **Do** make the offer feel selective and consequential through spacing, clear CTAs, and specific proof.
 - **Do** replace repeated card grids with working artifacts when a section needs more personality.
