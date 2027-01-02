@@ -1,0 +1,23 @@
+# Knight Rider Consulting
+
+> Knight Rider Consulting is a boutique product development consultancy founded by Dale Lotts. One small senior team takes a new software product from an unproven opportunity to a first release: validation, product strategy, design, full-stack engineering, testing, launch, and handover to the client's team.
+
+Knight Rider Consulting, Inc. serves engineering leaders, product leaders, and technology executives in the United States who need senior help before hiring a full product team. Typical situations: an opportunity nobody has proven, a first release that keeps growing, or pressure to add AI to a product.
+
+Contact: hello@knightrider.com, or the form at https://knightrider.com/#contact. If the work looks like a fit, the firm usually replies within two business days.
+
+The names on the site (Meta, Visa, IBM, Johnson & Johnson, Allstate, American Airlines, USAA, Pearson VUE, Galvanize) are the founder's prior roles and consulting contexts. Not all are Knight Rider clients.
+
+## Pages
+
+- [Home](https://knightrider.com/): What the firm does, when to call, what a client holds at the end, and the contact form.
+- [Services](https://knightrider.com/services): MVP development consulting, from product discovery and validation through strategy, design, engineering, testing, launch, AI-assisted development, and handover.
+- [About](https://knightrider.com/about): The consultancy, its founder, its partner network, the standards it works to, and recommendations from colleagues.
+
+## Full text
+
+- [Full site text](https://knightrider.com/llms-full.txt): The complete text of all three pages in one Markdown file.
+
+## Optional
+
+- [Founder: Dale Lotts](https://www.dalelotts.com/): The founder's personal site.
