@@ -139,6 +139,7 @@
         --brand-light: oklch(72% 0.15 285);
         --header-scrim: oklch(9% 0.008 24 / 0.75);
         --max: 1160px;
+        --ease-out-quart: cubic-bezier(0.25, 1, 0.5, 1);
         --measure: 760px;
       }
       * {
@@ -235,10 +236,13 @@
         gap: 20px;
         color: var(--text-soft);
         font-size: 14px;
+        font-weight: 700;
       }
       .nav-links a {
         display: inline-flex;
         align-items: center;
+        justify-content: center;
+        min-width: 44px;
         min-height: 44px;
       }
       .nav-links a:hover,
@@ -256,10 +260,16 @@
         background: var(--identity-red-dark);
         color: var(--text);
         font-weight: 700;
-        transition: background 0.18s ease;
+        transition:
+          transform 0.18s var(--ease-out-quart),
+          background 0.18s var(--ease-out-quart);
       }
       .button:hover {
+        transform: translateY(-1px);
         background: var(--identity-red-hover);
+      }
+      .button:active {
+        transform: translateY(0) scale(0.985);
       }
       main {
         max-width: var(--max);
@@ -308,8 +318,8 @@
       .blocks {
         display: grid;
         gap: 14px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
         margin-top: clamp(36px, 6vw, 60px);
-        max-width: 900px;
       }
       .block {
         border: 1px solid var(--border);
@@ -327,10 +337,19 @@
       .block p + p {
         margin-top: 12px;
       }
-      .quote {
-        margin: 18px 0 0;
+      .block.wide {
+        grid-column: 1 / -1;
+      }
+      .quotes {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 18px 28px;
+        margin-top: 18px;
         padding-top: 18px;
         border-top: 1px solid var(--border-soft);
+      }
+      .quote {
+        margin: 0;
       }
       .quote blockquote {
         margin: 0;
@@ -415,18 +434,33 @@
         .nav-links .nav-section {
           display: none;
         }
+        .blocks,
+        .quotes {
+          grid-template-columns: minmax(0, 1fr);
+        }
       }
 
       @media (max-width: 620px) {
+        .nav {
+          padding: 12px 16px;
+          gap: 10px;
+        }
+        .brand img {
+          width: 38px;
+          height: 38px;
+        }
         .brand span {
           display: none;
-        }
-        .nav-links {
-          gap: 14px;
         }
         .nav-links .button {
           min-width: 76px;
           padding: 0 14px;
+          white-space: nowrap;
+        }
+        main,
+        .footer-inner {
+          padding-left: 16px;
+          padding-right: 16px;
         }
         .cta-long {
           display: none;
@@ -485,40 +519,6 @@
           </p>
         </section>
 
-        <section class="block" aria-labelledby="a-colleagues">
-          <h2 id="a-colleagues">What colleagues say</h2>
-          <p>
-            From recommendations on
-            <a href="https://www.linkedin.com/in/dalelotts/" rel="me noopener"
-              >Dale's LinkedIn profile</a
-            >.
-          </p>
-          <figure class="quote">
-            <blockquote>
-              <p>
-                “Dale had a unique ability to meet teams where they were and move them forward with
-                clarity, confidence, and momentum.”
-              </p>
-            </blockquote>
-            <figcaption>David LaHaye, worked with Dale at Veritas</figcaption>
-          </figure>
-          <figure class="quote">
-            <blockquote>
-              <p>“One can always count on him to take on the most difficult of the problems.”</p>
-            </blockquote>
-            <figcaption>Sushil Kumar, former colleague</figcaption>
-          </figure>
-          <figure class="quote">
-            <blockquote>
-              <p>
-                “If you have the opportunity to work with Dale, take it. You'll find it to be a
-                rewarding and productive relationship.”
-              </p>
-            </blockquote>
-            <figcaption>Roger Grantham, former colleague</figcaption>
-          </figure>
-        </section>
-
         <section class="block" aria-labelledby="a-team">
           <h2 id="a-team">Small senior team, trusted partners</h2>
           <p>
@@ -529,6 +529,42 @@
             We work closely with other boutique consultancies that share the same mindset and
             approach. Partners join only when they improve the outcome.
           </p>
+        </section>
+
+        <section class="block wide" aria-labelledby="a-colleagues">
+          <h2 id="a-colleagues">What colleagues say</h2>
+          <p>
+            From recommendations on
+            <a href="https://www.linkedin.com/in/dalelotts/" rel="me noopener"
+              >Dale's LinkedIn profile</a
+            >.
+          </p>
+          <div class="quotes">
+            <figure class="quote">
+              <blockquote>
+                <p>
+                  “Dale had a unique ability to meet teams where they were and move them forward with
+                  clarity, confidence, and momentum.”
+                </p>
+              </blockquote>
+              <figcaption>David LaHaye, worked with Dale at Veritas</figcaption>
+            </figure>
+            <figure class="quote">
+              <blockquote>
+                <p>“One can always count on him to take on the most difficult of the problems.”</p>
+              </blockquote>
+              <figcaption>Sushil Kumar, former colleague</figcaption>
+            </figure>
+            <figure class="quote">
+              <blockquote>
+                <p>
+                  “If you have the opportunity to work with Dale, take it. You'll find it to be a
+                  rewarding and productive relationship.”
+                </p>
+              </blockquote>
+              <figcaption>Roger Grantham, former colleague</figcaption>
+            </figure>
+            </div>
         </section>
 
         <section class="block" aria-labelledby="a-standards">
