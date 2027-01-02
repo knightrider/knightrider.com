@@ -271,8 +271,9 @@ below `620px`. Sections are spaced by `clamp(56px, 7vw, 76px)` top and bottom.
   Section headers are one column (`760px` maximum): heading, then supporting copy. No label sits
   above a heading. The
   situation cards use named grid areas so one card can lead.
-- **Services and About:** A single column. Body copy holds a `760px` measure and content blocks stop
-  at `900px`.
+- **Services and About:** Content blocks fill the same `1160px` container as the home page in two
+  columns. On About the colleague quotes span both columns and sit three across. The header is
+  identical on all three pages: same link weight, size, spacing, and CTA.
 - **Breakpoints:** `900px` collapses every multi-column grid to one column and hides the Experience
   link in the navigation. `620px` hides the brand wordmark, shortens the navigation CTA to "Start",
   and stacks the form. `480px` and `360px` only tighten the navigation CTA. The thanks and 404 pages
