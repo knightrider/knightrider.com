@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-05-24T14:55:00Z",
+  "generatedAt": "2027-01-02T06:35:02Z",
   "title": "Design System: Knight Rider Consulting",
   "extensions": {
     "colorMeta": {
@@ -94,64 +94,109 @@
           "oklch(95% 0.018 255)"
         ]
       },
-      "quiet-slate": {
-        "role": "neutral",
-        "displayName": "Quiet Slate",
-        "canonical": "oklch(56% 0.018 255)",
+      "identity-red": {
+        "role": "primary",
+        "displayName": "Identity Red",
+        "canonical": "oklch(62% 0.25 29)",
         "tonalRamp": [
-          "oklch(16% 0.018 255)",
-          "oklch(26% 0.018 255)",
-          "oklch(36% 0.018 255)",
-          "oklch(46% 0.018 255)",
-          "oklch(58% 0.018 255)",
-          "oklch(70% 0.018 255)",
-          "oklch(84% 0.018 255)",
-          "oklch(94% 0.018 255)"
+          "oklch(18% 0.08 29)",
+          "oklch(28% 0.13 29)",
+          "oklch(38% 0.18 29)",
+          "oklch(50% 0.22 29)",
+          "oklch(62% 0.25 29)",
+          "oklch(72% 0.19 29)",
+          "oklch(84% 0.09 29)",
+          "oklch(95% 0.03 29)"
         ]
       },
-      "coaching-violet": {
+      "identity-red-dark": {
         "role": "primary",
-        "displayName": "Coaching Violet",
+        "displayName": "Identity Red Dark",
+        "canonical": "oklch(45% 0.21 29)",
+        "tonalRamp": [
+          "oklch(15% 0.126 29)",
+          "oklch(25% 0.168 29)",
+          "oklch(35% 0.189 29)",
+          "oklch(45% 0.21 29)",
+          "oklch(55% 0.21 29)",
+          "oklch(68% 0.168 29)",
+          "oklch(82% 0.095 29)",
+          "oklch(94% 0.032 29)"
+        ]
+      },
+      "identity-red-hover": {
+        "role": "primary",
+        "displayName": "Identity Red Hover",
+        "canonical": "oklch(55% 0.23 29)",
+        "tonalRamp": [
+          "oklch(15% 0.138 29)",
+          "oklch(25% 0.184 29)",
+          "oklch(35% 0.207 29)",
+          "oklch(45% 0.23 29)",
+          "oklch(55% 0.23 29)",
+          "oklch(68% 0.184 29)",
+          "oklch(82% 0.104 29)",
+          "oklch(94% 0.035 29)"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "oklch(100% 0.006 24 / 0.09)",
+        "tonalRamp": [
+          "oklch(15% 0.006 24)",
+          "oklch(25% 0.006 24)",
+          "oklch(35% 0.006 24)",
+          "oklch(45% 0.006 24)",
+          "oklch(56% 0.006 24)",
+          "oklch(68% 0.006 24)",
+          "oklch(82% 0.006 24)",
+          "oklch(94% 0.006 24)"
+        ]
+      },
+      "hairline-soft": {
+        "role": "neutral",
+        "displayName": "Hairline Soft",
+        "canonical": "oklch(100% 0.006 24 / 0.055)",
+        "tonalRamp": [
+          "oklch(15% 0.006 24)",
+          "oklch(25% 0.006 24)",
+          "oklch(35% 0.006 24)",
+          "oklch(45% 0.006 24)",
+          "oklch(56% 0.006 24)",
+          "oklch(68% 0.006 24)",
+          "oklch(82% 0.006 24)",
+          "oklch(94% 0.006 24)"
+        ]
+      },
+      "product-violet": {
+        "role": "primary",
+        "displayName": "Product Violet",
         "canonical": "oklch(56% 0.17 285)",
         "tonalRamp": [
-          "oklch(15% 0.11 277)",
-          "oklch(25% 0.13 277)",
-          "oklch(35% 0.15 277)",
-          "oklch(45% 0.17 277)",
-          "oklch(56% 0.17 277)",
-          "oklch(68% 0.14 277)",
-          "oklch(82% 0.08 277)",
-          "oklch(94% 0.025 277)"
+          "oklch(15% 0.11 285)",
+          "oklch(25% 0.13 285)",
+          "oklch(35% 0.15 285)",
+          "oklch(45% 0.17 285)",
+          "oklch(56% 0.17 285)",
+          "oklch(68% 0.14 285)",
+          "oklch(82% 0.08 285)",
+          "oklch(94% 0.025 285)"
         ]
       },
-      "coaching-violet-light": {
+      "product-violet-light": {
         "role": "primary",
-        "displayName": "Coaching Violet Light",
+        "displayName": "Product Violet Light",
         "canonical": "oklch(72% 0.15 285)",
         "tonalRamp": [
-          "oklch(18% 0.11 277)",
-          "oklch(28% 0.13 277)",
-          "oklch(40% 0.15 277)",
-          "oklch(52% 0.17 277)",
-          "oklch(66% 0.16 277)",
-          "oklch(76% 0.12 277)",
-          "oklch(86% 0.07 277)",
-          "oklch(95% 0.025 277)"
-        ]
-      },
-      "signal-green": {
-        "role": "secondary",
-        "displayName": "Signal Green",
-        "canonical": "oklch(70% 0.18 155)",
-        "tonalRamp": [
-          "oklch(16% 0.09 160)",
-          "oklch(26% 0.11 160)",
-          "oklch(36% 0.13 160)",
-          "oklch(48% 0.15 160)",
-          "oklch(60% 0.15 160)",
-          "oklch(72% 0.11 160)",
-          "oklch(84% 0.07 160)",
-          "oklch(94% 0.025 160)"
+          "oklch(18% 0.11 285)",
+          "oklch(28% 0.13 285)",
+          "oklch(40% 0.15 285)",
+          "oklch(52% 0.17 285)",
+          "oklch(66% 0.16 285)",
+          "oklch(76% 0.12 285)",
+          "oklch(86% 0.07 285)",
+          "oklch(95% 0.025 285)"
         ]
       },
       "danger-rose": {
@@ -168,50 +213,52 @@
           "oklch(86% 0.07 18)",
           "oklch(95% 0.025 18)"
         ]
-      },
-      "identity-red": {
-        "role": "primary",
-        "displayName": "Identity Red",
-        "canonical": "oklch(62% 0.25 29)",
-        "tonalRamp": [
-          "oklch(18% 0.08 29)",
-          "oklch(28% 0.13 29)",
-          "oklch(38% 0.18 29)",
-          "oklch(50% 0.22 29)",
-          "oklch(62% 0.25 29)",
-          "oklch(72% 0.19 29)",
-          "oklch(84% 0.09 29)",
-          "oklch(95% 0.03 29)"
-        ]
       }
     },
     "typographyMeta": {
       "display": {
         "displayName": "Display",
-        "purpose": "Hero headlines and only the largest brand declarations."
+        "purpose": "Hero headlines only."
       },
       "headline": {
         "displayName": "Headline",
-        "purpose": "Section-level claims and major narrative turns."
+        "purpose": "Section declarations and major narrative turns."
       },
       "title": {
         "displayName": "Title",
-        "purpose": "Card headings, process steps, and proof titles."
+        "purpose": "Card titles, proof titles, and process steps."
       },
       "body": {
         "displayName": "Body",
-        "purpose": "Readable explanatory copy and form text."
+        "purpose": "General text."
+      },
+      "lead": {
+        "displayName": "Lead Body",
+        "purpose": "Hero and section-level explanation."
+      },
+      "metric": {
+        "displayName": "Metric",
+        "purpose": "Proof figures on cards."
+      },
+      "small": {
+        "displayName": "Small",
+        "purpose": "Navigation links, footers, form notes, and supporting detail."
       },
       "label": {
         "displayName": "Label",
-        "purpose": "Operational metadata, counters, and compact proof labels."
+        "purpose": "Short operational labels, counters, and metadata."
       }
     },
     "shadows": [
       {
         "name": "ambient-panel",
-        "value": "var(--shadow)",
-        "purpose": "Large proof artifacts, quote bands, forms, and hero panels."
+        "value": "0 24px 80px var(--deep-shadow), inset 0 1px 0 var(--surface-hairline-strong)",
+        "purpose": "The hero engagement panel, the contact form, and the skip link."
+      },
+      {
+        "name": "sheet-lift",
+        "value": "inset 0 1px 0 var(--surface-hairline-strong), 0 18px 44px var(--soft-shadow)",
+        "purpose": "The example decision brief."
       },
       {
         "name": "inset-hairline",
@@ -219,67 +266,95 @@
         "purpose": "Standard cards that need separation without floating."
       },
       {
-        "name": "violet-mark-glow",
-        "value": "inset 0 0 18px var(--violet-glow)",
-        "purpose": "Tiny identity marks only."
+        "name": "focus-ring-red",
+        "value": "0 0 0 6px var(--red-ring)",
+        "purpose": "Keyboard focus on links and buttons, paired with a 2px red outline."
       },
       {
-        "name": "signal-dot-glow",
-        "value": "0 0 20px var(--green)",
-        "purpose": "Tiny readiness or progress dots only."
+        "name": "focus-halo-violet",
+        "value": "0 0 0 4px var(--focus-ring)",
+        "purpose": "Focused form fields."
       }
     ],
     "motion": [
       {
-        "name": "state-transition",
-        "value": "transform .18s ease, border-color .18s ease, background .18s ease",
-        "purpose": "Button and state feedback."
+        "name": "ease-out-quart",
+        "value": "cubic-bezier(0.25, 1, 0.5, 1)",
+        "purpose": "Button and field state feedback (180ms)."
+      },
+      {
+        "name": "ease-out-quint",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Scroll reveals (550ms, opacity and transform)."
+      },
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Skip link slide-in (180ms)."
       },
       {
         "name": "hover-lift",
         "value": "translateY(-1px)",
-        "purpose": "Subtle acknowledgement for clickable pills and buttons."
+        "purpose": "Acknowledgement on buttons."
+      },
+      {
+        "name": "reveal",
+        "value": "opacity 0.55s, translate3d(0, 18px, 0) to none",
+        "purpose": "Hero, section header, and panel entrances; disabled under prefers-reduced-motion."
       }
     ],
     "breakpoints": [
       {
-        "name": "nav-collapse",
+        "name": "grid-collapse",
         "value": "900px"
       },
       {
-        "name": "mobile-form",
+        "name": "mobile",
         "value": "620px"
+      },
+      {
+        "name": "nav-cta-tight",
+        "value": "480px"
+      },
+      {
+        "name": "nav-cta-tightest",
+        "value": "360px"
+      },
+      {
+        "name": "status-pages",
+        "value": "560px"
       }
     ],
     "semanticCssTokens": {
       "surface": [
+        "--surface",
         "--surface-soft",
         "--surface-hover",
-        "--surface-highlight",
         "--surface-hairline",
         "--surface-hairline-strong"
       ],
+      "border": [
+        "--border",
+        "--border-soft",
+        "--border-medium",
+        "--border-hover",
+        "--field-border"
+      ],
       "scrim": [
         "--header-scrim",
-        "--panel-scrim",
         "--panel-strong",
-        "--panel-stronger",
         "--input-bg"
       ],
       "interaction": [
         "--focus-border",
         "--focus-ring",
         "--red-label",
-        "--red-bright",
-        "--red-ring",
-        "--red-dot"
+        "--red-ring"
       ],
       "signal": [
         "--violet-glow",
-        "--violet-glow-strong",
-        "--violet-wash",
-        "--violet-wash-strong",
-        "--green-wash"
+        "--hero-red-glow",
+        "--hero-violet-glow"
       ],
       "validation": [
         "--danger-border",
@@ -289,12 +364,15 @@
         "--danger-wash",
         "--danger-halo"
       ],
-      "depth": ["--deep-shadow", "--soft-shadow", "--mask-strong", "--shadow"]
+      "depth": [
+        "--deep-shadow",
+        "--soft-shadow",
+        "--shadow"
+      ]
     },
     "performance": {
-      "fontLoading": "Google Fonts stylesheet loads asynchronously with media=print/onload, display=optional, and a noscript fallback to preserve first paint and avoid web-font layout shift.",
-      "logoImage": "Navigation mark includes intrinsic width/height plus async decoding and high fetch priority because it is above the fold.",
-      "lastMeasured": "2026-05-24T16:57:01Z"
+      "fontLoading": "Five self-hosted woff2 files in assets/fonts with font-display: swap; Saira Condensed 700 and Atkinson Hyperlegible 400 are preloaded. Nothing loads from Google Fonts.",
+      "logoImage": "Navigation mark includes intrinsic width/height plus async decoding and high fetch priority because it is above the fold."
     }
   },
   "components": [
@@ -302,87 +380,88 @@
       "name": "Primary Button",
       "kind": "button",
       "refersTo": "button-primary",
-      "description": "The highest-intent CTA, now using Identity Red for Start a conversation.",
+      "description": "The single highest-intent action on a surface, filled with Identity Red Dark.",
       "html": "<button class=\"ds-btn-primary\">Start a conversation</button>",
-      "css": ".ds-btn-primary { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:0 16px; border-radius:999px; border:1px solid var(--border-medium); background:var(--identity-red); color:var(--text); font-family:Atkinson Hyperlegible,system-ui,sans-serif; font-size:16px; font-weight:510; cursor:pointer; transition:transform .18s ease, border-color .18s ease, background .18s ease; } .ds-btn-primary:hover { transform:translateY(-1px); background:var(--red-bright); } .ds-btn-primary:focus-visible { outline:none; box-shadow:0 0 0 4px var(--focus-ring); }"
+      "css": ".ds-btn-primary { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:0 16px; border-radius:999px; font-family:'Atkinson Hyperlegible',system-ui,sans-serif; font-size:16px; font-weight:700; text-decoration:none; cursor:pointer; transition:transform .18s var(--ease-out-quart), border-color .18s var(--ease-out-quart), background .18s var(--ease-out-quart); border:1px solid var(--border-medium); background:var(--identity-red-dark); color:var(--text); } .ds-btn-primary:hover { transform:translateY(-1px); background:var(--identity-red-hover); } .ds-btn-primary:active { transform:none; } .ds-btn-primary:focus-visible { outline:2px solid var(--red-label); outline-offset:4px; box-shadow:0 0 0 6px var(--red-ring); }"
     },
     {
       "name": "Secondary Button",
       "kind": "button",
       "refersTo": "button-secondary",
-      "description": "A quiet exploratory action for intra-page navigation.",
+      "description": "A quiet action for intra-page navigation and lower-commitment exploration.",
       "html": "<a class=\"ds-btn-secondary\" href=\"#\">See how we help</a>",
-      "css": ".ds-btn-secondary { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:0 16px; border-radius:999px; border:1px solid var(--border); background:var(--surface-hairline); color:var(--text); text-decoration:none; font-family:Atkinson Hyperlegible,system-ui,sans-serif; font-size:16px; font-weight:510; transition:transform .18s ease, border-color .18s ease, background .18s ease; } .ds-btn-secondary:hover { transform:translateY(-1px); border-color:var(--border-hover); background:var(--surface-hover); } .ds-btn-secondary:focus-visible { outline:none; box-shadow:0 0 0 4px var(--focus-ring); }"
+      "css": ".ds-btn-secondary { display:inline-flex; align-items:center; justify-content:center; min-height:44px; padding:0 16px; border-radius:999px; font-family:'Atkinson Hyperlegible',system-ui,sans-serif; font-size:16px; font-weight:700; text-decoration:none; cursor:pointer; transition:transform .18s var(--ease-out-quart), border-color .18s var(--ease-out-quart), background .18s var(--ease-out-quart); border:1px solid var(--border); background:var(--surface-hairline); color:var(--text); } .ds-btn-secondary:hover { transform:translateY(-1px); border-color:var(--border-hover); background:var(--surface-hover); } .ds-btn-secondary:active { transform:none; } .ds-btn-secondary:focus-visible { outline:2px solid var(--red-label); outline-offset:4px; box-shadow:0 0 0 6px var(--red-ring); }"
     },
     {
-      "name": "Client Chip",
-      "kind": "chip",
-      "refersTo": "chip-client",
-      "description": "A compact factual proof marker for client names and experience signals.",
-      "html": "<span class=\"ds-client-chip\">Pearson VUE</span>",
-      "css": ".ds-client-chip { display:inline-flex; align-items:center; padding:7px 10px; border:1px solid var(--border-soft); border-radius:999px; background:var(--surface-soft); color:var(--muted); font-family:Atkinson Hyperlegible,system-ui,sans-serif; font-size:12px; font-weight:510; line-height:18px; }"
+      "name": "Proof Cell",
+      "kind": "custom",
+      "refersTo": "proof-cell",
+      "description": "A compact experience fact: a figure over a muted caption.",
+      "html": "<div class=\"ds-proof\"><b>32 years</b><span>production software</span></div>",
+      "css": ".ds-proof { padding:15px; border:1px solid var(--border-soft); border-radius:14px; background:var(--surface-soft); color:var(--text); font-family:'Atkinson Hyperlegible',system-ui,sans-serif; } .ds-proof b { display:block; font-size:18px; font-weight:700; letter-spacing:-.03em; } .ds-proof span { display:block; margin-top:2px; color:var(--muted); font-size:12px; }"
     },
     {
       "name": "Standard Card",
       "kind": "card",
       "refersTo": "card",
-      "description": "A quiet grouping surface for services, proof, and process steps.",
-      "html": "<article class=\"ds-card\"><div class=\"ds-card-label\">02 / XP</div><h3>Extreme Programming in real code</h3><p>Teach practices by pairing on the actual product, not toy exercises.</p></article>",
-      "css": ".ds-card { border:1px solid var(--border); border-radius:18px; background:var(--surface-hairline); padding:22px; box-shadow:inset 0 1px 0 var(--surface-hairline); color:var(--text); font-family:Atkinson Hyperlegible,system-ui,sans-serif; } .ds-card-label { color:var(--brand-light); font-family:'JetBrains Mono',ui-monospace,monospace; font-size:12px; margin-bottom:14px; } .ds-card h3 { margin:0 0 12px; font-size:22px; line-height:1.15; font-weight:510; letter-spacing:-.03em; } .ds-card p { margin:0; color:var(--muted); font-size:15px; line-height:1.65; }"
+      "description": "A quiet grouping surface for reasons to call, proof, and experience.",
+      "html": "<article class=\"ds-card\"><h3>Adaptive exam systems</h3><p>Adaptive exam and content systems. About 25,000 QA hours reduced in year one.</p></article>",
+      "css": ".ds-card { border:1px solid var(--border); border-radius:18px; background:var(--surface); padding:22px; box-shadow:inset 0 1px 0 var(--surface-hairline); color:var(--text); font-family:'Atkinson Hyperlegible',system-ui,sans-serif; } .ds-card h3 { margin:0 0 12px; font-size:22px; line-height:1.15; font-weight:700; letter-spacing:-.035em; } .ds-card p { margin:0; color:var(--muted); font-size:16px; line-height:1.65; }"
     },
     {
       "name": "Input Field",
       "kind": "input",
       "refersTo": "input",
-      "description": "Dark, direct form input with a violet focus halo.",
+      "description": "Dark form input with a violet focus border and halo.",
       "html": "<label class=\"ds-field\"><span>Name</span><input placeholder=\"Your name\" /></label>",
-      "css": ".ds-field { display:grid; gap:8px; color:var(--text-soft); font-family:Atkinson Hyperlegible,system-ui,sans-serif; font-size:13px; font-weight:510; } .ds-field input { width:100%; border:1px solid var(--border); border-radius:12px; background:var(--input-bg); color:var(--text); padding:13px 14px; font:inherit; font-size:16px; font-weight:400; outline:none; } .ds-field input:focus-visible { border-color:var(--focus-border); box-shadow:0 0 0 4px var(--focus-ring); }"
+      "css": ".ds-field { display:grid; gap:8px; color:var(--text-soft); font-family:'Atkinson Hyperlegible',system-ui,sans-serif; font-size:14px; font-weight:700; } .ds-field input { width:100%; box-sizing:border-box; border:1px solid var(--field-border); border-radius:12px; background:var(--input-bg); color:var(--text); padding:13px 14px; font:inherit; font-size:16px; font-weight:400; outline:none; } .ds-field input:hover { border-color:var(--border-hover); } .ds-field input:focus-visible { border-color:var(--focus-border); box-shadow:0 0 0 4px var(--focus-ring); }"
     },
     {
       "name": "Sticky Navigation",
       "kind": "nav",
       "refersTo": "nav-primary",
-      "description": "Compact sticky brand header with muted links and one contact CTA.",
-      "html": "<nav class=\"ds-nav\"><a class=\"ds-brand\" href=\"#\"><span class=\"ds-brand-mark\">KR</span><span>Knight Rider Consulting</span></a><div class=\"ds-nav-links\"><a href=\"#\">Work</a><a href=\"#\">XP + AI</a><a class=\"ds-nav-cta\" href=\"#\">Start a conversation</a></div></nav>",
-      "css": ".ds-nav { display:flex; align-items:center; justify-content:space-between; gap:18px; padding:16px 22px; background:var(--header-scrim); border-bottom:1px solid var(--border-soft); color:var(--text); font-family:Atkinson Hyperlegible,system-ui,sans-serif; } .ds-brand { display:flex; align-items:center; gap:12px; color:inherit; text-decoration:none; font-weight:510; letter-spacing:-.02em; } .ds-brand-mark { width:34px; height:34px; display:grid; place-items:center; border:1px solid var(--border); border-radius:10px; background:linear-gradient(135deg,var(--border),var(--surface-soft)); box-shadow:inset 0 0 18px var(--violet-glow); font-family:'JetBrains Mono',ui-monospace,monospace; font-size:13px; color:var(--brand-light); } .ds-nav-links { display:flex; align-items:center; gap:20px; font-size:13px; font-weight:510; } .ds-nav-links a { color:var(--muted); text-decoration:none; } .ds-nav-links a:hover { color:var(--text); } .ds-nav-cta { min-height:44px; display:inline-flex; align-items:center; padding:0 16px; border:1px solid var(--border); border-radius:999px; background:var(--surface-hairline); }"
+      "description": "Sticky header with the mark, condensed wordmark, section and page links, and one contact CTA.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-brand\" href=\"#\"><span class=\"ds-brand-mark\"><svg viewBox=\"0 0 24 24\" width=\"26\" height=\"26\" aria-hidden=\"true\"><path d=\"M4 4h4v7l6-7h5l-6.5 7.5L19 20h-5l-4.5-6.2L8 15.5V20H4z\" fill=\"currentColor\"/></svg></span><span class=\"ds-brand-text\">Knight Rider Consulting</span></a><div class=\"ds-nav-links\"><a href=\"#\">Experience</a><a href=\"#\">Services</a><a href=\"#\">About</a><a class=\"ds-nav-cta\" href=\"#\">Start a conversation</a></div></nav>",
+      "css": ".ds-nav { display:flex; align-items:center; justify-content:space-between; gap:18px; padding:16px 22px; background:var(--header-scrim); border-bottom:1px solid var(--border-soft); color:var(--text); font-family:'Atkinson Hyperlegible',system-ui,sans-serif; } .ds-brand { display:flex; align-items:center; gap:12px; min-height:44px; color:inherit; text-decoration:none; } .ds-brand-mark { width:42px; height:42px; display:grid; place-items:center; border:1px solid var(--border-medium); border-radius:10px; background:var(--bg-logo); color:var(--identity-red); } .ds-brand-text { font-family:'Saira Condensed','Atkinson Hyperlegible',system-ui,sans-serif; font-size:18px; font-weight:800; text-transform:uppercase; letter-spacing:.03em; white-space:nowrap; } .ds-nav-links { display:flex; align-items:center; gap:20px; color:var(--text-soft); font-size:14px; font-weight:700; } .ds-nav-links a { color:inherit; text-decoration:none; } .ds-nav-links a:hover { color:var(--text); } .ds-nav-links a:focus-visible { outline:2px solid var(--red-label); outline-offset:4px; box-shadow:0 0 0 6px var(--red-ring); } .ds-nav-links .ds-nav-cta { min-height:44px; display:inline-flex; align-items:center; padding:0 16px; border:1px solid var(--border-medium); border-radius:999px; background:var(--identity-red-dark); color:var(--text); font-size:16px; } .ds-nav-links .ds-nav-cta:hover { background:var(--identity-red-hover); }"
     },
     {
-      "name": "Operating Loop Panel",
+      "name": "Example Decision Brief",
       "kind": "custom",
       "refersTo": "operating-loop-panel",
-      "description": "The signature artifact that frames consulting as a working agreement rather than a fake dashboard.",
-      "html": "<aside class=\"ds-loop-panel\"><div class=\"ds-loop-top\"><span>Operating loop</span><code>KR-01</code></div><div class=\"ds-loop-card\"><h3>Listen where the work happens</h3><p>Observe the code, meetings, handoffs, pipeline, and customer friction before prescribing change.</p><span class=\"ds-status\">Start with reality</span></div></aside>",
-      "css": ".ds-loop-panel { position:relative; overflow:hidden; padding:22px; border:1px solid var(--border); border-radius:24px; background:linear-gradient(180deg,var(--surface-highlight),var(--surface-soft)); box-shadow:0 24px 80px var(--deep-shadow), inset 0 1px 0 var(--surface-hairline-strong); color:var(--text); font-family:Atkinson Hyperlegible,system-ui,sans-serif; } .ds-loop-panel::before { content:''; position:absolute; inset:-2px; background:radial-gradient(circle at 72% 10%, var(--violet-glow-strong), transparent 17rem); pointer-events:none; } .ds-loop-top, .ds-loop-card { position:relative; z-index:1; } .ds-loop-top { display:flex; justify-content:space-between; margin-bottom:22px; color:var(--text-soft); font-size:14px; font-weight:510; } .ds-loop-top code { font-family:'JetBrains Mono',ui-monospace,monospace; color:var(--muted); font-size:12px; } .ds-loop-card { padding:16px; border:1px solid var(--border-soft); border-radius:15px; background:var(--panel-scrim); } .ds-loop-card h3 { margin:0 0 6px; font-size:18px; line-height:1.2; font-weight:510; letter-spacing:-.03em; } .ds-loop-card p { margin:0; color:var(--muted); font-size:14px; line-height:1.5; } .ds-status { display:flex; align-items:center; gap:9px; margin-top:12px; color:var(--text-soft); font-size:13px; } .ds-status::before { content:''; width:8px; height:8px; border-radius:50%; background:var(--green); }"
+      "description": "The signature hero artifact: an illustrative product decision brief.",
+      "html": "<article class=\"ds-sheet\"><div class=\"ds-sheet-meta\"><span>Product decision brief</span><span>Illustrative example, not a client</span></div><h2>Appointment reminders for independent clinics</h2><dl><div><dt>Customer</dt><dd>Front-desk staff at clinics with one to five practitioners.</dd></div><div><dt>Decision</dt><dd>Build two-way text reminders first. Leave online booking out of the first release.</dd></div><div><dt>Next check</dt><dd>After four weeks in three clinics, do missed appointments fall by a third?</dd></div></dl></article>",
+      "css": ".ds-sheet { border:1px solid var(--border); border-radius:18px; background:var(--panel-strong); padding:22px; box-shadow:inset 0 1px 0 var(--surface-hairline-strong), 0 18px 44px var(--soft-shadow); color:var(--text); font-family:'Atkinson Hyperlegible',system-ui,sans-serif; } .ds-sheet-meta { display:flex; justify-content:space-between; gap:12px; margin-bottom:14px; color:var(--muted); font-size:12px; } .ds-sheet h2 { margin:0 0 14px; font-size:22px; font-weight:700; letter-spacing:-.035em; line-height:1.15; } .ds-sheet dl { margin:0; } .ds-sheet dl div { display:grid; grid-template-columns:96px 1fr; gap:12px; padding:10px 0; border-top:1px solid var(--border-soft); } .ds-sheet dt { color:var(--muted); font-size:14px; } .ds-sheet dd { margin:0; color:var(--text-soft); font-size:14px; line-height:1.55; }"
     }
   ],
   "narrative": {
-    "northStar": "The Working Agreement",
-    "overview": "This system should feel like a small group of senior practitioners sitting beside a team and making the work legible. It is dark because the scene is concentrated technical decision-making: engineering leaders and teams looking at consequential software, late enough in the problem that vague optimism is no longer useful. The mood is human, plain-spoken, team-centered, collaborative, and selective. Knight Rider Consulting is a boutique consultancy founded by Dale Lotts, but the brand should not center Dale as the product. It should present a close-working consulting practice that can collaborate with other boutique consultancies sharing similar methods, standards, and delivery values. The current surface uses a restrained technical palette, compact labels, large low-weight headlines, soft panels, and quiet signal accents. That restraint is useful only when it supports credibility. It must never collapse into generic SaaS, AI-startup gloss, dashboard theater, or transformation-speak.",
+    "northStar": "The Product Decision Room",
+    "overview": "This system should feel like a small group of senior product practitioners helping leaders make a product decision they can stand behind. It is dark because the scene is concentrated product and technical decision-making: leaders looking at a consequential opportunity, late enough that vague optimism is no longer useful. The mood is human, plain-spoken, team-centered, collaborative, standards-driven, and selective.\n\nKnight Rider Consulting is a boutique product development consultancy founded by Dale Lotts, but the brand should not center Dale as the product. It should present a close-working product practice that can collaborate with other boutique consultancies sharing similar methods, standards, and delivery values. The core message is high-standards co-creation: \"You care about the product. So do we.\"\n\nThe standards message should be backed by concrete operating discipline inspired by the engineering standards repository: outcomes first, the smallest correct thing, small provable releases, no hidden product decisions, visible failure over silent recovery, validation evidence before completion claims, accessibility as correctness, and AI with clear outcomes, constraints, evaluations, and feedback loops.\n\nThe current surface uses a restrained technical palette, compact labels, condensed identity headlines, soft panels, and quiet signal accents. That restraint is useful only when it supports credibility. It must never collapse into generic SaaS, AI-startup gloss, dashboard theater, or transformation-speak.",
     "keyCharacteristics": [
-      "Dark, focused, and calm, with violet used as a coaching signal rather than a decorative glow.",
-      "Large confident typography, low ornament, and enough negative space to let difficult topics breathe.",
+      "Dark, focused, and calm, with red used as the identity and action signal and violet used as a product/practice signal.",
+      "Large condensed identity typography for major page turns, quieter title typography for cards and details, and enough negative space to let difficult topics breathe.",
       "Rounded panels are allowed, but only when they clarify a real grouping or workflow.",
-      "Copy and visuals should feel like working agreements, diagnostic notes, and field-tested practice."
+      "Copy and visuals should feel like working agreements, product standards, diagnostic notes, and field-tested practice.",
+      "When the site says \"high standards,\" it should name observable behaviors rather than vague quality claims."
     ],
     "rules": [
       {
-        "name": "The One Coaching Color Rule",
-        "body": "Violet is the brand action color. Do not introduce extra saturated accents for variety.",
+        "name": "The Logo Is the Punch Rule",
+        "body": "Let the red/white mark carry the aggressive energy. Surround it with calm copy, disciplined spacing, and restrained surfaces.",
         "section": "colors"
       },
       {
-        "name": "The Signal, Not Decoration Rule",
-        "body": "Green means readiness, progress, or reality check. If it is only decorative, remove it.",
+        "name": "The Two-Signal Rule",
+        "body": "Red means Knight Rider identity and primary action. Violet means product/practice structure. If a color does not fit one of those meanings, it probably does not belong.",
         "section": "colors"
       },
       {
         "name": "The Tinted Dark Rule",
-        "body": "Neutrals should stay slightly tinted and layered. Avoid pure black and pure white in new work.",
+        "body": "Neutrals should stay slightly tinted and layered. Avoid pure black and pure white in new interface work, while preserving the logo asset as supplied.",
         "section": "colors"
       },
       {
-        "name": "The Plain-Spoken Scale Rule",
-        "body": "Let type size and spacing create authority. Do not reach for gradient text, decorative italics, or all-caps body copy.",
+        "name": "The Loud Headline, Quiet Detail Rule",
+        "body": "Let the hero and section headings carry the logo’s racing energy. Let cards, proof, and form details speak in a quieter title case.",
         "section": "typography"
       },
       {
@@ -394,20 +473,25 @@
         "name": "The Weight Belongs to Meaning Rule",
         "body": "Heavy shadow is reserved for containers that change the visitor's understanding of the offer. Ordinary service cards stay quiet.",
         "section": "elevation"
+      },
+      {
+        "name": "The Content Is Never Withheld Rule",
+        "body": "Motion can pace attention, but it must not make visitors scroll through blank space. If a reveal target occupies a large area, animate the containing section or panel, not every child card.",
+        "section": "motion"
       }
     ],
     "dos": [
-      "Do keep the system direct, practical, and trusted. Every visual move should support a senior boutique consultancy\u2019s credibility.",
+      "Do keep the system direct, practical, and trusted. Every visual move should support a senior boutique product development consultancy’s credibility.",
+      "Do make high standards tangible through product judgment, engineering care, clear process, co-creation, explicit decisions, accessibility, and verification evidence.",
       "Do imply close collaboration and trusted partner relationships without making the company feel large, generic, or outsourced.",
-      "Do use Coaching Violet as the only primary action color.",
-      "Do use Signal Green for status-like cues only.",
+      "Do use Identity Red as the primary action color and Product Violet as the product/practice accent.",
       "Do make the offer feel selective and consequential through spacing, clear CTAs, and specific proof.",
       "Do replace repeated card grids with working artifacts when a section needs more personality.",
       "Do maintain WCAG AA contrast, visible keyboard focus, semantic labels, and mobile-friendly targets."
     ],
     "donts": [
       "Don't use generic SaaS and AI-startup landing page patterns.",
-      "Don't use vague productivity promises, glossy AI magic, gradient-heavy hero clich\u00e9s, interchangeable card grids, dashboard theater, or corporate transformation-speak.",
+      "Don't use vague productivity promises, glossy AI magic, gradient-heavy hero clichés, interchangeable card grids, dashboard theater, or corporate transformation-speak.",
       "Don't make the consulting offer feel like staff augmentation, a course catalog, or a trendy AI agency.",
       "Don't make the company feel like a personal brand centered on Dale, even though Dale is the founder.",
       "Don't use gradient text.",
@@ -416,6 +500,5 @@
       "Don't repeat tiny uppercase tracked labels above every section unless the pattern earns its place.",
       "Don't let mono type become shorthand for technical sophistication."
     ]
-  },
-  "updatedAt": "2026-05-24T16:57:01Z"
+  }
 }

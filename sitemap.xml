@@ -3,7 +3,13 @@
   <url>
     <loc>https://knightrider.com/</loc>
     <lastmod>2027-01-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://knightrider.com/services</loc>
+    <lastmod>2027-01-01</lastmod>
+  </url>
+  <url>
+    <loc>https://knightrider.com/about</loc>
+    <lastmod>2027-01-01</lastmod>
   </url>
 </urlset>

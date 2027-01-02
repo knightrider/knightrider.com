@@ -1,0 +1,534 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-C082L8EJPX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+
+      gtag("config", "G-C082L8EJPX");
+    </script>
+    <title>MVP Development Consulting Services | Knight Rider</title>
+    <meta
+      name="description"
+      content="Product strategy, design, full-stack engineering, testing, and launch for a first release, from a small senior team. Handover included."
+    />
+    <link rel="canonical" href="https://knightrider.com/services" />
+    <meta name="theme-color" content="#040202" />
+    <meta property="og:title" content="MVP Development Consulting Services | Knight Rider" />
+    <meta
+      property="og:description"
+      content="Product strategy, design, full-stack engineering, testing, and launch for a first release, from a small senior team. Handover included."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://knightrider.com/services" />
+    <meta property="og:site_name" content="Knight Rider Consulting" />
+    <meta property="og:image" content="https://knightrider.com/assets/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Knight Rider Consulting: Launch the right product." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" type="image/png" href="/assets/favicon-96.png" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <link
+      rel="preload"
+      href="/assets/fonts/saira-condensed-700-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link
+      rel="preload"
+      href="/assets/fonts/atkinson-hyperlegible-400-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebPage",
+            "name": "Services",
+            "url": "https://knightrider.com/services",
+            "isPartOf": {
+              "@type": "WebSite",
+              "name": "Knight Rider Consulting",
+              "url": "https://knightrider.com/"
+            }
+          },
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://knightrider.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Services",
+                "item": "https://knightrider.com/services"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+    <style>
+      @font-face {
+        font-family: "Saira Condensed";
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: url("/assets/fonts/saira-condensed-700-latin.woff2") format("woff2");
+      }
+      @font-face {
+        font-family: "Saira Condensed";
+        font-style: normal;
+        font-weight: 800;
+        font-display: swap;
+        src: url("/assets/fonts/saira-condensed-800-latin.woff2") format("woff2");
+      }
+      @font-face {
+        font-family: "Atkinson Hyperlegible";
+        font-style: normal;
+        font-weight: 400;
+        font-display: swap;
+        src: url("/assets/fonts/atkinson-hyperlegible-400-latin.woff2") format("woff2");
+      }
+      @font-face {
+        font-family: "Atkinson Hyperlegible";
+        font-style: normal;
+        font-weight: 700;
+        font-display: swap;
+        src: url("/assets/fonts/atkinson-hyperlegible-700-latin.woff2") format("woff2");
+      }
+      @font-face {
+        font-family: "JetBrains Mono";
+        font-style: normal;
+        font-weight: 400 500;
+        font-display: swap;
+        src: url("/assets/fonts/jetbrains-mono-500-latin.woff2") format("woff2");
+      }
+      :root {
+        color-scheme: dark;
+        --bg: oklch(9% 0.008 24);
+        --bg-deep: oklch(4% 0.006 24);
+        --bg-tail: oklch(10% 0.008 24);
+        --surface: oklch(100% 0.006 24 / 0.035);
+        --border: oklch(100% 0.006 24 / 0.09);
+        --border-soft: oklch(100% 0.006 24 / 0.055);
+        --border-medium: oklch(100% 0.006 24 / 0.16);
+        --text: oklch(97% 0.006 24);
+        --text-soft: oklch(86% 0.018 255);
+        --muted: oklch(72% 0.02 255);
+        --identity-red-dark: oklch(45% 0.21 29);
+        --identity-red-hover: oklch(55% 0.23 29);
+        --red-label: oklch(78% 0.17 29);
+        --red-ring: oklch(62% 0.25 29 / 0.16);
+        --brand-light: oklch(72% 0.15 285);
+        --header-scrim: oklch(9% 0.008 24 / 0.75);
+        --max: 1160px;
+        --measure: 760px;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        max-width: 100%;
+        overflow-x: clip;
+        background-color: var(--bg);
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        font-family:
+          "Atkinson Hyperlegible",
+          system-ui,
+          -apple-system,
+          BlinkMacSystemFont,
+          "Segoe UI",
+          sans-serif;
+        background:
+          radial-gradient(circle at 12% 0%, oklch(62% 0.25 29 / 0.26), transparent 31rem),
+          radial-gradient(circle at 82% 8%, oklch(56% 0.17 285 / 0.16), transparent 28rem),
+          linear-gradient(180deg, var(--bg-deep), var(--bg) 24rem, var(--bg-tail) 100%);
+        color: var(--text);
+        line-height: 1.5;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      :where(a):focus-visible {
+        outline: 2px solid var(--red-label);
+        outline-offset: 4px;
+        box-shadow: 0 0 0 6px var(--red-ring);
+      }
+      .skip-link {
+        position: fixed;
+        left: 16px;
+        top: 86px;
+        z-index: 100;
+        transform: translateX(-130%);
+        border-radius: 999px;
+        background: var(--identity-red-dark);
+        padding: 10px 14px;
+        font-weight: 700;
+      }
+      .skip-link:focus {
+        transform: translateX(0);
+      }
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        backdrop-filter: blur(18px);
+        background: var(--header-scrim);
+        border-bottom: 1px solid var(--border-soft);
+      }
+      .nav,
+      .footer-inner {
+        max-width: var(--max);
+        margin: 0 auto;
+        padding: 16px 22px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 18px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+        gap: 12px;
+      }
+      .brand img {
+        width: 42px;
+        height: 42px;
+        border: 1px solid var(--border-medium);
+        border-radius: 10px;
+        display: block;
+      }
+      .brand span {
+        font-family: "Saira Condensed", "Atkinson Hyperlegible", system-ui, sans-serif;
+        font-size: 18px;
+        text-transform: uppercase;
+        font-weight: 800;
+        letter-spacing: 0.03em;
+        white-space: nowrap;
+      }
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 20px;
+        color: var(--text-soft);
+        font-size: 14px;
+      }
+      .nav-links a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+      }
+      .nav-links a:hover,
+      .nav-links a[aria-current="page"] {
+        color: var(--text);
+      }
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        padding: 0 16px;
+        border-radius: 999px;
+        border: 1px solid var(--border-medium);
+        background: var(--identity-red-dark);
+        color: var(--text);
+        font-weight: 700;
+        transition: background 0.18s ease;
+      }
+      .button:hover {
+        background: var(--identity-red-hover);
+      }
+      main {
+        max-width: var(--max);
+        margin: 0 auto;
+        padding: clamp(44px, 7vw, 84px) 22px 24px;
+      }
+      .breadcrumb {
+        font-family: "JetBrains Mono", ui-monospace, monospace;
+        font-size: 12px;
+        color: var(--muted);
+        margin-bottom: 22px;
+      }
+      .breadcrumb a {
+        color: var(--text-soft);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+      h1,
+      h2 {
+        margin: 0;
+        font-family: "Saira Condensed", "Atkinson Hyperlegible", system-ui, sans-serif;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: -0.018em;
+      }
+      h1 {
+        max-width: 900px;
+        font-size: clamp(30px, 6vw, 44px);
+        line-height: 0.97;
+      }
+      h2 {
+        font-size: clamp(22px, 3.2vw, 30px);
+        line-height: 1.05;
+        margin-bottom: 12px;
+      }
+      p {
+        margin: 0;
+        color: var(--text-soft);
+      }
+      .lede {
+        max-width: var(--measure);
+        margin-top: 24px;
+        font-size: clamp(18px, 2vw, 22px);
+        line-height: 1.55;
+      }
+      .blocks {
+        display: grid;
+        gap: 14px;
+        margin-top: clamp(36px, 6vw, 60px);
+        max-width: 900px;
+      }
+      .block {
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        background: var(--surface);
+        padding: clamp(20px, 3vw, 30px);
+      }
+      .block p,
+      .block li {
+        max-width: var(--measure);
+        color: var(--muted);
+        font-size: 16px;
+        line-height: 1.65;
+      }
+      .block p + p {
+        margin-top: 12px;
+      }
+      .block a {
+        color: var(--text);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+      ul {
+        padding: 0;
+        margin: 14px 0 0;
+        list-style: none;
+      }
+      li {
+        position: relative;
+        padding-left: 18px;
+        margin-top: 8px;
+      }
+      li::before {
+        content: "";
+        position: absolute;
+        left: 1px;
+        top: 0.82em;
+        width: 8px;
+        height: 2px;
+        border-radius: 999px;
+        background: var(--brand-light);
+      }
+      .cta {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 14px 22px;
+        margin-top: clamp(32px, 5vw, 48px);
+      }
+      .cta a:not(.button) {
+        color: var(--text-soft);
+        text-decoration: underline;
+        text-underline-offset: 3px;
+      }
+      .footer {
+        border-top: 1px solid var(--border-soft);
+        margin-top: 54px;
+      }
+      .footer-inner {
+        padding-top: 30px;
+        padding-bottom: 30px;
+        color: var(--muted);
+        font-size: 14px;
+      }
+      .footer nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px 18px;
+      }
+      .footer a {
+        color: var(--text-soft);
+      }
+      .cta-short {
+        display: none;
+      }
+      ::selection {
+        background: var(--identity-red-dark);
+        color: var(--text);
+      }
+      .footer a:hover {
+        color: var(--text);
+      }
+
+      @media (max-width: 620px) {
+        .brand span {
+          display: none;
+        }
+        .nav-links {
+          gap: 14px;
+        }
+        .nav-links .button {
+          min-width: 76px;
+          padding: 0 14px;
+        }
+        .cta-long {
+          display: none;
+        }
+        .cta-short {
+          display: inline;
+        }
+        .footer-inner {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        * {
+          transition-duration: 0.001ms !important;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="/" aria-label="Knight Rider Consulting home">
+          <img src="/assets/krc-mark.png" width="720" height="720" decoding="async" alt="" />
+          <span>Knight Rider Consulting</span>
+        </a>
+        <div class="nav-links">
+          <a href="/services" aria-current="page">Services</a>
+          <a href="/about">About</a>
+          <a href="/#contact" class="button"
+            ><span class="cta-long">Start a conversation</span
+            ><span class="cta-short">Start</span></a
+          >
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">Home</a> / Services</nav>
+      <h1>MVP development consulting, from validation to first release</h1>
+      <p class="lede">
+        Knight Rider Consulting takes a new software product from an unproven opportunity to a first
+        release your team can own. One small senior team covers product strategy, design,
+        engineering, testing, and launch, so you do not have to hire a full product team before the
+        direction is proven.
+      </p>
+
+      <div class="blocks">
+        <section class="block" aria-labelledby="s-discovery">
+          <h2 id="s-discovery">Product discovery and validation</h2>
+          <p>
+            Before anything is built, we establish who the product serves, what it solves, and what
+            would prove it is worth building.
+          </p>
+          <ul>
+            <li>Customer need validated against real evidence</li>
+            <li>Product risk and business risk stated in plain language</li>
+            <li>A product decision brief leadership can act on</li>
+          </ul>
+        </section>
+
+        <section class="block" aria-labelledby="s-strategy">
+          <h2 id="s-strategy">Product strategy for the first release</h2>
+          <p>
+            We shape the smallest credible release: narrow enough to ship, real enough to learn
+            from. Scope stays tied to product value, and every product decision is explicit.
+          </p>
+        </section>
+
+        <section class="block" aria-labelledby="s-build">
+          <h2 id="s-build">Product design and full-stack engineering</h2>
+          <p>
+            Product, design, and engineering run in one accountable loop, with one thread from
+            customer context to launch.
+          </p>
+          <ul>
+            <li>Full-stack engineering with tests</li>
+            <li>Clear technical decisions, recorded as they are made</li>
+            <li>Accessible interfaces, treated as correctness</li>
+            <li>No novelty for its own sake</li>
+          </ul>
+        </section>
+
+        <section class="block" aria-labelledby="s-launch">
+          <h2 id="s-launch">Testing and launch</h2>
+          <p>
+            Work ships in small, provable releases. Behavior is tested, failures are visible instead
+            of silently recovered, and nothing is called done without validation evidence. After
+            release, launch signals feed the next decision.
+          </p>
+        </section>
+
+        <section class="block" aria-labelledby="s-ai">
+          <h2 id="s-ai">AI-assisted product development</h2>
+          <p>
+            AI is a delivery capability, used where it improves the outcome. It is grounded in clear
+            outcomes, constraints, evaluations, and feedback loops: automation with guardrails.
+          </p>
+        </section>
+
+        <section class="block" aria-labelledby="s-handover">
+          <h2 id="s-handover">Handover to your team</h2>
+          <p>
+            The engagement ends with a clean ownership path: decision records, trade-offs, runbooks,
+            and ownership notes for the team that takes the product forward.
+          </p>
+        </section>
+      </div>
+
+      <div class="cta">
+        <a class="button" href="/#contact">Talk about a product</a>
+        <a href="/about">About the consultancy</a>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-inner">
+        <div>© 2027 Knight Rider Consulting, Inc.</div>
+        <nav aria-label="Footer">
+          <a href="/">Home</a>
+          <a href="/services">Services</a>
+          <a href="/about">About</a>
+          <a href="https://www.dalelotts.com/" rel="me noopener">Founder: Dale Lotts</a>
+        </nav>
+      </div>
+    </footer>
+  </body>
+</html>
